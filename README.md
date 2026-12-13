@@ -10,6 +10,8 @@ Computer Science graduate from Tanta University (2025) and an ITI graduate. I bu
 
 [Live demo](https://pharma-link-front-end.vercel.app/) · [Backend](https://github.com/ziadhanii/PharmaLink-Backend) · [Frontend](https://github.com/ziadhanii/PharmaLink-Frontend)
 
+> Backend and Frontend are forks of the team's upstream repos: [Shady-Mo/PharmaLink](https://github.com/Shady-Mo/PharmaLink) and [Omar-Nabil2/PharmaLink-Front-End](https://github.com/Omar-Nabil2/PharmaLink-Front-End). I was the backend lead and the top contributor, with 222 commits on the backend.
+
 My ITI graduation project: patients upload prescriptions and order medicine, with multi-branch stock checks, order splitting and delivery routing. Built with .NET 10 (clean architecture), Angular and SQL Server.
 
 I was the backend lead and the top contributor (222 commits), and I built the three AI pieces:
