@@ -20,7 +20,7 @@ I was the backend lead and the top contributor (222 commits), and I built the th
 
 ### More projects
 
-- **[realworld-go-vue](https://github.com/ziadhanii/realworld-go-vue)** — Full-stack social networking app built with Go (Fiber), Vue.js, and MongoDB.
+- **[realworld-go-vue](https://github.com/ziadhanii/realworld-go-vue)** — RealWorld social app backend built with Go (Fiber), MongoDB, JWT, and Swagger.
 - **[quickbite-vue-dotnet](https://github.com/ziadhanii/quickbite-vue-dotnet)** — Full-stack food ordering app built with Vue 3, Pinia, .NET 10 Web API, and EF Core.
 - **[Restaurants-API](https://github.com/ziadhanii/Restaurants-API)** — Clean Architecture RESTful API built with .NET 10, MediatR, SQL Server, and Identity.
 - **[VoluNet-API](https://github.com/ziadhanii/VoluNet-API)** — RESTful API for a volunteer and charity management platform built with ASP.NET Core, EF Core, SQL Server, Redis, and SignalR.
